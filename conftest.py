@@ -1,5 +1,5 @@
 # Pytest bootstrap for ComfyUI-IntoTheLatent-Speech. Puts the repo root on sys.path so tests can
-# import the comfy-free engine modules (`nodes.civitai_metadata.*`, `nodes.prompt_batch_core`)
+# import the comfy-free engine modules (`nodes.breeze_tts_core`, `nodes.whisper_core`)
 # without a ComfyUI install. GPL-3.0, like the rest of the pack.
 import os
 import sys

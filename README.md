@@ -29,7 +29,10 @@ git clone https://github.com/Into-The-Latent/ComfyUI-IntoTheLatent-Speech
 
 Without Git: on this GitHub page click **Code → Download ZIP**, unpack the ZIP into
 `ComfyUI/custom_nodes` and rename the unpacked folder from `ComfyUI-IntoTheLatent-Speech-main` to
-`ComfyUI-IntoTheLatent-Speech`.
+`ComfyUI-IntoTheLatent-Speech`. Check the result: the file `requirements.txt` must sit directly in
+`ComfyUI/custom_nodes/ComfyUI-IntoTheLatent-Speech`. Windows' "Extract All" often adds one more folder
+level (`ComfyUI-IntoTheLatent-Speech-main` inside `ComfyUI-IntoTheLatent-Speech-main`); in that case
+move the inner folder up into `custom_nodes`, rename it and delete the empty outer one.
 
 **2. Install the requirements with ComfyUI's own Python.**
 
@@ -61,11 +64,16 @@ ComfyUI Manager can install the pack with **Install via Git URL** and the addres
 `https://github.com/Into-The-Latent/ComfyUI-IntoTheLatent-Speech`. It also installs the requirements
 for you. This button is switched off by default. To switch it on, close ComfyUI, open the Manager's
 `config.ini` (the Manager prints its path in the console when ComfyUI starts; usually
-`ComfyUI/user/__manager/config.ini`) and add this line under `[default]`:
+`ComfyUI/user/__manager/config.ini`) and find the line `allow_git_url_install = False` in the
+`[default]` section. Change it to:
 
 ```ini
 allow_git_url_install = true
 ```
+
+Change the existing line; do not add a second one. Only if the line is missing, add it under
+`[default]`. Older Manager versions do not know this line; there, Install via Git URL needs
+`security_level = weak` (or `normal-`) in the same section instead.
 
 Then start ComfyUI again. It only works when ComfyUI runs on your own computer (the default address
 `127.0.0.1`). Restart ComfyUI once more after the install.
