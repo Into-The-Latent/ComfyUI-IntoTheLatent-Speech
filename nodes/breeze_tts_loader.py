@@ -27,10 +27,11 @@ _CACHE: dict = {}          # cache_key -> BreezeHandle; at most one entry (one 7
 _LICENSE_PRINTED = False
 _FAST_PATH_NOTE_PRINTED = False
 INSTALL_HINT = ("Breeze TTS's dependencies are not installed (transformers >= 4.57, < 6; numpy; librosa; "
-                "soundfile). Run ComfyUI Manager's 'Try fix' for ComfyUI-IntoTheLatent-Speech, or: "
-                "pip install -r custom_nodes/ComfyUI-IntoTheLatent-Speech/requirements.txt (the model code itself "
-                "ships inside the pack under vendor/breeze-tts; needs torch >= 2.7; the install never upgrades "
-                "or replaces torch)")
+                "soundfile). Install them with ComfyUI's own Python: "
+                "pip install -r custom_nodes/ComfyUI-IntoTheLatent-Speech/requirements.txt, then restart ComfyUI. "
+                "The Installation section of the pack's README has the exact command for portable and venv "
+                "installs. (The model code itself ships inside the pack under vendor/breeze-tts; needs "
+                "torch >= 2.7; the install never upgrades or replaces torch.)")
 
 
 def _snapshot_dir() -> str:

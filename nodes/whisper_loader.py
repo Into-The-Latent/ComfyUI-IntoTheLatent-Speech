@@ -23,8 +23,11 @@ _MODELS_SUBDIR = "whisper"
 folder_paths.add_model_folder_path(_MODELS_SUBDIR, os.path.join(folder_paths.models_dir, _MODELS_SUBDIR))
 
 _CACHE: dict = {}          # cache_key -> WhisperHandle; at most one entry
-INSTALL_HINT = ("Whisper needs the `transformers` package (>= 4.57, < 6) in ComfyUI's Python. Run ComfyUI "
-                "Manager's 'Try fix' for ComfyUI-IntoTheLatent-Speech, or: pip install \"transformers>=4.57,<6\"")
+INSTALL_HINT = ("Whisper needs the `transformers` package (>= 4.57, < 6) in ComfyUI's Python. Install the "
+                "pack's requirements with ComfyUI's own Python: "
+                "pip install -r custom_nodes/ComfyUI-IntoTheLatent-Speech/requirements.txt, then restart "
+                "ComfyUI. The Installation section of the pack's README has the exact command for portable "
+                "and venv installs.")
 
 
 def _snapshot_dir(name: str) -> str:
