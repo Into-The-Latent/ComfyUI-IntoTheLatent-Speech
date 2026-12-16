@@ -72,11 +72,11 @@ allow_git_url_install = true
 ```
 
 Change the existing line; do not add a second one. Only if the line is missing, add it under
-`[default]`. Older Manager versions do not know this line; there, Install via Git URL needs
-`security_level = weak` (or `normal-`) in the same section instead.
+`[default]`. Older Manager versions do not know this line; with those, use steps 1 to 3 above.
 
 Then start ComfyUI again. It only works when ComfyUI runs on your own computer (the default address
-`127.0.0.1`). Restart ComfyUI once more after the install.
+`127.0.0.1`). Restart ComfyUI once more after the install. You can set the line back to `False`
+afterwards.
 
 ### The nodes are still missing
 
